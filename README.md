@@ -43,11 +43,12 @@ I’m into DSA, competitive programming, Android development, backend learning, 
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3ddc84?style=for-the-badge&logo=android)
 
 ---
-📈 GitHub Stats  
 
-![Stats](https://github-readme-stats.vercel.app/api?divyakumari7&show_icons=true&theme=tokyonight)
+## 🚀 GitHub Progress
 
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?divyakumari7&layout=compact&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=divyakumari7&theme=tokyonight)
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=divyakumari7&theme=tokyo-night)
 
 
 ---
