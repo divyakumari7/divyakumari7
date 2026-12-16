@@ -179,16 +179,16 @@ public class DivyaKumari {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyakumari7&theme=tokyonight" alt="GitHub Profile Summary" width="95%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyakumari7&theme=tokyonight&v=2" alt="GitHub Profile Summary" width="95%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=divyakumari7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="175" />
-  <img src="https://streak-stats.demolab.com?user=divyakumari7&theme=tokyonight&hide_border=true&background=0d1117&timezone=Asia%2FKolkata" alt="GitHub Streak" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=divyakumari7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true&v=2" alt="GitHub Stats" height="175" />
+  <img src="https://streak-stats.demolab.com?user=divyakumari7&theme=tokyonight&hide_border=true&background=0d1117&timezone=Asia%2FKolkata&v=2" alt="GitHub Streak" height="175" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=divyakumari7&theme=tokyonight&utcOffset=5.5" alt="Productive Time (IST)" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=divyakumari7&theme=tokyonight&utcOffset=5.5&v=2" alt="Productive Time (IST)" height="175" />
 </p>
 
 ---
