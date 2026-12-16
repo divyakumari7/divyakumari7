@@ -32,6 +32,8 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=divyakumari7&label=Profile%20Views&color=6e40c9&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/divyakumari7?label=Followers&style=flat-square&color=1f6feb" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AWS%20Cloud-10b981?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/AWS-3%C3%97%20Certified-FF9900?style=flat-square" alt="AWS 3x Certified" />
 </p>
 
 ---
@@ -78,6 +80,26 @@ public class DivyaKumari {
 
 </details>
 
+<details>
+<summary>🩺 <b>Inspect <code>GET /actuator/health</code></b> (Spring Boot engineer telemetry)</summary>
+
+```json
+{
+  "status": "UP",
+  "engineer": "Divya Kumari",
+  "degree": "B.Tech CSE (2024–2028)",
+  "components": {
+    "jvm":       { "status": "UP", "version": "Java 21" },
+    "backend":   { "status": "UP", "frameworks": ["Spring Boot", "Spring Security", "FastAPI"] },
+    "dataLayer": { "status": "UP", "engines": ["PostgreSQL", "MySQL", "Redis"] },
+    "cloud":     { "status": "UP", "awsCerts": ["SAA-C03", "DEA-C01", "CLF-C02"] },
+    "dsaEngine": { "status": "UP", "solved": "1,200+", "contests": "120+" }
+  }
+}
+```
+
+</details>
+
 ---
 
 ## ⚡ What I Engineer
@@ -102,6 +124,17 @@ public class DivyaKumari {
     </td>
   </tr>
 </table>
+
+**🏗️ System Blueprint — How I Architect Backends**
+
+```text
+[ REST / OpenAPI ] ──▶ [ Spring Security ] ──▶ [ Spring Boot (Java 21) ]
+                                                          │
+          ┌────────────────────────┬──────────────────────┴───────────────────┐
+          ▼                        ▼                                          ▼
+[ Redis Cache Layer ]   [ PostgreSQL + Flyway ]                      [ AWS • Docker ]
+Low-Latency Lookups     Optimistic Locking & Idempotency             Cloud Pipelines
+```
 
 ---
 
@@ -177,10 +210,6 @@ public class DivyaKumari {
 ---
 
 ## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=divyakumari7&theme=tokyonight&v=2" alt="GitHub Profile Summary" width="95%" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=divyakumari7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true&v=2" alt="GitHub Stats" height="175" />
